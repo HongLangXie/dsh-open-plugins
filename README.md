@@ -48,7 +48,7 @@
 dsh plugin --profile desktop add "link:<本仓库目录>/<插件目录>"
 
 # 或者直接从 GitHub 子目录安装（前提：git 可达）
-dsh plugin --profile desktop add "git+https://github.com/<owner>/<repo>.git#path:/<插件目录>"
+dsh plugin --profile desktop add "git+https://github.com/HongLangXie/dsh-open-plugins.git#path:/<插件目录>"
 ```
 
 装好后按各插件 README 的「怎么用 / 怎么装」小节确认（有的插件有设置页，有的只有工具，有的要客户端半边刷新一次页面）。
