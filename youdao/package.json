@@ -1,0 +1,42 @@
+{
+  "name": "dsh-plugin-youdao",
+  "version": "0.4.0",
+  "description": "有道云笔记：本地只读模式（直接读桌面客户端 SQLite，不登录、不碰 cookie）+ 设置页一键登录 + 浏览器会话模式 + Cookie 模式，列目录/读正文/新建与追加 Markdown 笔记",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "src",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "youdao",
+    "youdao-note",
+    "markdown"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-slots"
+      ]
+    }
+  }
+}

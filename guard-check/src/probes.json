@@ -1,0 +1,39 @@
+{
+  "说明": "第三方插件的本地判活探针。占位符：{HOME}=DSH_HOME，{PROFILE}=当前 profile 目录。只有确实能在本机静态判断的才写进来——判不了的留空，别用假绿糊过去。",
+  "packages": {
+    "@caob23/dsh-browser-control": {
+      "dirs": ["{HOME}/browser-control-extension/extension"],
+      "port": 9777,
+      "hint": "浏览器扩展连不上、browser_* 报 bridge disabled"
+    },
+    "@eddyskywalker/dsh-chatgpt-subscription": {
+      "filesAny": [
+        "{HOME}/storages/opendesign-credentials.json",
+        "{HOME}/storages/opendesign-credentials.json.dpapi",
+        "{HOME}/storages/opendesign-pool.json",
+        "{HOME}/storages/opendesign-pool.json.dpapi"
+      ],
+      "hint": "订阅路由从模型列表消失，或对话直接 401"
+    },
+    "@michengai/dsh-im-connect": {
+      "dirs": ["{HOME}/dsh-im-connect"],
+      "hint": "IM 消息不再进会话（网关掉线）"
+    },
+    "@was35/dsh-reclaim": {
+      "dirs": ["{HOME}/.dsh-reclaim-trash"],
+      "hint": "回收站面板打不开或审计结果全 0"
+    },
+    "@zhangfengshun/dsh-remote-ssh": {
+      "files": ["{HOME}/dsh-remote-ssh/settings.json"],
+      "hint": "侧栏 Remote-SSH 面板空白或工具报镜像目录不可用"
+    },
+    "dsh-our-free-model": {
+      "files": ["{HOME}/our-free-model/settings.json", "{HOME}/our-free-model/catalog.json"],
+      "hint": "免费模型全部报错，设置页渠道列表空白"
+    },
+    "dsh-plugin": {
+      "files": ["{PROFILE}/gro.ngilp-hsd-versions.json"],
+      "hint": "插件市场列表空 / 一直加载，安装任务卡在队列"
+    }
+  }
+}

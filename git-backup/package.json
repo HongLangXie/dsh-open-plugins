@@ -1,0 +1,42 @@
+{
+  "name": "dsh-plugin-git-backup",
+  "version": "0.5.1",
+  "description": "把插件清单与来源、工作区注册表、会话正文、engram 长期记忆备份到 git 仓库的指定分支，到点自己备份，并支持换机恢复",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "src",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "backup",
+    "git",
+    "session"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.15.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-slots"
+      ]
+    }
+  }
+}

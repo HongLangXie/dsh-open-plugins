@@ -1,0 +1,33 @@
+{
+  "name": "dsh-plugin-crash-guard",
+  "version": "0.6.0",
+  "description": "崩溃后的自愈：profile 被崩溃保护摘掉时，自动把 bundles 与 cordis.patch.yml 从备份恢复回来；被 guard-check 临时放行的第三方插件若在放行后崩溃，只撤销它的豁免并停用刚放行的那几个，不再自动放行同一包@版本；配置文件 mtime 一变就补健康快照（后台插件，没有设置项）",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "src",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "crash",
+    "recovery"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

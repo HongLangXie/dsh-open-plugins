@@ -1,0 +1,31 @@
+{
+  "name": "dsh-plugin-cordis-bash",
+  "version": "0.1.0",
+  "description": "把宿主自带的 cordis agent preset 在运行时复刻成 cordis-bash：其余行原样，只把 shell 面换成 Windows 原生 bash（dsh-bash-native 的 rubash 引擎）",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "dsh-plugin-client-guard",
+  "version": "0.2.0",
+  "description": "写盘前拦住非法 client.js：半成品到不了磁盘，HMR 就拉不到，DSH 不会被会话搞崩",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "src",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "dsh-plugin-preface",
+  "version": "0.3.2",
+  "description": "开工前言：把使用者的常设要求注入系统提示词；并行段按会话档次（默认 / 加速 / 加急）裁剪——默认档不强调并行",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "src",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

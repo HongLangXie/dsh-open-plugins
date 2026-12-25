@@ -1,0 +1,8 @@
+# web-search-deepseek-account bundle patch: one loader row.
+# id 与目录名一致，发布后不要改（profile 按 id 覆盖配置）。
+# ⚠️ id 必须避开宿主自带的 loader 行：`@deepseek-ai/dsh-web-search-deepseek` 的行 id 就是
+# `web-search-deepseek`，同名会让这条 insert 挂不上（症状：web_search 报
+# "configured web provider ... is not registered"）。
+- insert:
+    - id: web-search-deepseek-account
+      name: dsh-plugin-web-search-deepseek-account

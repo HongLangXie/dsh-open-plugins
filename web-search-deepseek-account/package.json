@@ -1,0 +1,31 @@
+{
+  "name": "dsh-plugin-web-search-deepseek-account",
+  "version": "0.1.5",
+  "description": "把 web_search 换成 DeepSeek 账号的 deepseek-flash 原生联网搜索（不依赖聊天路由）",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "src",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

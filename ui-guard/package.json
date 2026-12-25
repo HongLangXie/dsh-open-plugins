@@ -1,0 +1,38 @@
+{
+  "name": "dsh-plugin-ui-guard",
+  "version": "0.7.0",
+  "description": "工具派发前机械拒绝危险的本机操作：抢前台焦点 / 驱动真实鼠标键盘 / 破解系统凭据（解密受保护数据）；被拦后可经使用者同意 guard_unlock 解禁到下一次消息；连续失败 2 次会拒一次并提醒先上报",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "src",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
+
+
+
+
+
+
+

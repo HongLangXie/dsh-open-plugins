@@ -1,0 +1,31 @@
+{
+  "name": "dsh-plugin-progress",
+  "version": "0.1.0",
+  "description": "进度自检与循环提醒：让会话与使用者知道当前在做什么、是否原地打转、下一步该做什么（不强行停止）",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "src",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

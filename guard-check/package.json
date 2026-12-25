@@ -1,0 +1,44 @@
+{
+  "name": "dsh-plugin-guard-check",
+  "version": "0.10.1",
+  "description": "插件自检 + 更新与填补 + 版本适配：体检后比对上游，预审通过才自动更新（装完复核、失败回滚），损坏且作者长期未更新则起会话自建替代；DSH 升版后把自己维护的插件 peer 范围并进当前运行时（第三方做符号级判定，符号齐全且原本就在启用清单里的按宿主原生精确版本豁免临时放行，崩溃后由 crash-guard 只隔离刚放行的那几个）；新增「版本不一致插件管理」：只列版本不符合当前 DSH 的已装插件，版本符合/升级后自动移出管理并撤销过期豁免，每条可手动启用或关闭；0.10.0 新增「DSH 更新前预检」：点击 Web 侧栏更新按钮先按宿主同一套版本门槛判据列出可能不能用的已启用/已关闭插件，弹窗确认「暂不更新 / 仍然更新」，并可用 guard_check(action=preflight, targetVersion=…) 只读预检",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "src",
+    "test",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "slots",
+        "remote"
+      ]
+    }
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  }
+}
