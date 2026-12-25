@@ -1,0 +1,9 @@
+{
+  "meta": {
+    "title": "Git panel (multi-repo)",
+    "description": "The Git tab above the conversation: lists every git repository under the workspace (the workspace need not be a repository root) and lets you stage, commit, read diffs, browse a lane commit graph (branches and merges), compare with the upstream (unpushed / unpulled commits and differing files), switch or create branches, pull and push — for local and SSH remote workspaces alike."
+  },
+  "gitRepos": {
+    "title": "Git panel"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "name": "dsh-plugin-git-repos",
+  "version": "0.5.2",
+  "description": "对话上方的 Git 面板：多仓库一览 + 泳道提交图 + 与远端对比（未拉取/未推送/文件差异）+ 暂存/提交/丢弃/diff/分支/推送拉取（本地与 SSH 远程工作区），危险操作一律弹窗确认",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "src/op-common.js",
+    "src/target.js",
+    "src/scan.js",
+    "src/gitops.js",
+    "src/graph.js",
+    "src/sync.js",
+    "src/remote.js",
+    "src/remote-scan.js",
+    "src/remote-git.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "git"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}

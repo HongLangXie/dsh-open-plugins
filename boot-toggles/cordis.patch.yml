@@ -1,0 +1,4 @@
+# boot-toggles bundle patch: one loader row.
+- insert:
+    - id: boot-toggles
+      name: dsh-plugin-boot-toggles

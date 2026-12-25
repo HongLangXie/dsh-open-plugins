@@ -1,0 +1,35 @@
+{
+  "name": "dsh-plugin-cookie-guard",
+  "version": "0.2.1",
+  "description": "本地鉴权 Cookie 防爆：按请求的 authority 认出并作废旧端口留下的 dsh-auth-*（签发时 + 任意响应两条判据），避免 Cookie 头越过 16KB 把本地欢迎页打成 431、桌面壳起不来",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "src",
+    "test",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  }
+}

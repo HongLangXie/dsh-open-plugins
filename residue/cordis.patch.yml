@@ -1,0 +1,5 @@
+# residue bundle patch: one loader row.
+# id 与目录名一致，发布后不要改（profile 按 id 覆盖配置）。
+- insert:
+    - id: residue
+      name: dsh-plugin-residue

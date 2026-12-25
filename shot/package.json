@@ -1,0 +1,32 @@
+{
+  "name": "dsh-plugin-shot",
+  "version": "0.3.4",
+  "description": "调试用：另起独立的 headless 浏览器进程 —— 按会话截图（日夜各一张）、实拍真窗口、后台点页面打字（全程不干扰当前界面）",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "src",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

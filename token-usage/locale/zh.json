@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "title": "Token 消耗",
+    "description": "按模型与会话统计 token 消耗（输入 / 输出 / 缓存读 / 缓存写）；只统计 token 数，不算金额、不上传、不联网。"
+  },
+  "tokenUsage": {
+    "title": "Token 消耗",
+    "session": "本会话",
+    "global": "全部历史",
+    "model": "模型",
+    "requests": "请求",
+    "input": "输入",
+    "output": "输出",
+    "cacheRead": "缓存读",
+    "loading": "加载中…",
+    "empty": "暂无数据",
+    "refresh": "刷新",
+    "updatedAt": "更新于 {{time}}"
+  }
+}

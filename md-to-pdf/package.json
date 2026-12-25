@@ -1,0 +1,40 @@
+{
+  "name": "dsh-plugin-md-to-pdf",
+  "version": "0.1.6",
+  "description": "把 Markdown 转成 PDF：走本机已有的 md → docx → pdf 链路（DSH 自带的 python-docx 与 LibreOffice Kit），零安装；入口是预览页「转成 PDF」按钮与工具 md_to_pdf（无设置页，缺环境时由报错自己说清缺什么、怎么装）",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "src",
+    "scripts",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-slots"
+      ]
+    }
+  }
+}

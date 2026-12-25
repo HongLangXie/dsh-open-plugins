@@ -1,0 +1,9 @@
+{
+  "meta": {
+    "title": "Settings Groups",
+    "description": "Groups the Settings sidebar into official / my own plugins / downloaded open-source plugins, each section collapsible. Layout only: no settings page is replaced, unloaded or disabled, and no setting value is read or written. If the ledger and the DOM do not line up, nothing is regrouped."
+  },
+  "settingsGroups": {
+    "nav": "Settings Groups"
+  }
+}

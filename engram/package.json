@@ -1,0 +1,33 @@
+{
+  "name": "dsh-plugin-engram",
+  "version": "0.1.1",
+  "description": "使用者的长期记忆（单记忆、全 DSH 互通）：把「方向」注入系统提示词，从对话里自动学习，纯 Markdown 可读可改",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "src",
+    "cordis.patch.yml",
+    "README.md",
+    "RULES.md"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "memory"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

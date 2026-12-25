@@ -1,0 +1,43 @@
+{
+  "name": "dsh-plugin-webview",
+  "version": "0.16.3",
+  "description": "内嵌浏览器：对话上方的「网站」页签（conversation.view，id webview，order 30）+ 租约 webview + page_* 工具（打开/读正文/快照/点击/输入/按键/求值/状态/显示隐藏、多页 tabs、站点列表与站点管理/密码/解除登录、历史/收藏/库、一键登录、CDP 浏览器与多标签、会话快照与登录看门狗、密码本式自动填充、cookie 仓库/会话自动保存等）；站点存在 <DSH_HOME>/webview/library.json 的 sites 段；密码只进凭据服务；工具都在宿主直接跑（浏览器没连上也能用）。",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "src",
+    "cordis.patch.yml",
+    "README.md",
+    "RULES.md"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "webview",
+    "browser",
+    "electron"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-slots"
+      ]
+    }
+  }
+}

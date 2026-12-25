@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "title": "Token Usage",
+    "description": "Token usage by model and session (input / output / cache read / cache write); token counts only — no cost estimates, no uploads, no network."
+  },
+  "tokenUsage": {
+    "title": "Token Usage",
+    "session": "This session",
+    "global": "All history",
+    "model": "Model",
+    "requests": "Requests",
+    "input": "Input",
+    "output": "Output",
+    "cacheRead": "Cache read",
+    "loading": "Loading…",
+    "empty": "No data yet",
+    "refresh": "Refresh",
+    "updatedAt": "Updated {{time}}"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "dsh-plugin-orchestrator",
+  "version": "0.1.0",
+  "description": "会话编排：跨工作区看会话状态、在指定工作区开新会话并派任务、给停住的会话发「继续」",
+  "type": "module",
+  "main": "index.js",
+  "exports": { ".": "./index.js", "./package.json": "./package.json" },
+  "files": ["index.js", "src", "cordis.patch.yml", "README.md"],
+  "keywords": ["dsh", "dsh-plugin", "deepseek-harness"],
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } }
+}

@@ -1,0 +1,39 @@
+{
+  "name": "dsh-plugin-delegate",
+  "version": "0.5.3",
+  "description": "多子任务三档：默认 / 加速 / 加急（默认档不强调派不派，按会话独立，会话头部按钮与 Ctrl+Alt+M 切换）；加速/加急按规模/时长/并行度收紧改文件，只在调用点拒绝、永不隐藏工具",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "src",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}

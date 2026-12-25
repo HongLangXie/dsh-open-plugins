@@ -1,0 +1,6 @@
+# im-frontdesk bundle patch: one loader row.
+# The id matches the directory name; once published it must not change
+# (profiles override config by id).
+- insert:
+    - id: im-frontdesk
+      name: dsh-plugin-im-frontdesk
