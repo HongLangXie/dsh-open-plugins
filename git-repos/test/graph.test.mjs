@@ -53,7 +53,7 @@ test('parseRefs splits decorations into names', () => {
 })
 
 test('parseGraphLog reads fields and drops a truncated tail', () => {
-  const record = (hash, parents, refs, subject, body) => [hash, parents, 'xie', '2026-11-20', refs, subject, body].join('\x1f')
+  const record = (hash, parents, refs, subject, body) => [hash, parents, 'dev', '2026-11-20', refs, subject, body].join('\x1f')
   const stdout = [
     record('a'.repeat(40), 'b'.repeat(40) + ' ' + 'c'.repeat(40), 'HEAD -> work, origin/work', 'merge', 'body line'),
     record('b'.repeat(40), 'c'.repeat(40), '', 'base', ''),

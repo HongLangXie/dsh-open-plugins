@@ -63,7 +63,7 @@ function makeRemotePair(t) {
 }
 
 test('parseCommitList and parseNameStatus read git output', () => {
-  const list = parseCommitList(['abc1234\x1fsubject\x1fxie\x1f2026-11-20', 'def5678\x1fother\x1fteam\x1f2026-11-19'].join('\0') + '\0')
+  const list = parseCommitList(['abc1234\x1fsubject\x1fdev\x1f2026-11-20', 'def5678\x1fother\x1fteam\x1f2026-11-19'].join('\0') + '\0')
   assert.deepEqual(list.map((row) => row.short), ['abc1234', 'def5678'])
   assert.equal(list[0].subject, 'subject')
   assert.deepEqual(parseNameStatus('M\tREADME.md\nA\tsrc/new.js\n'), [

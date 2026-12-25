@@ -152,7 +152,7 @@ const STATUS = {
 const LOG = {
   ok: true,
   commits: [
-    { short: 'abc1234', hash: 'abc1234def', author: 'xie', date: '2026-11-02', refs: 'HEAD -> work', subject: '插件 git-repos 0.2.0' },
+    { short: 'abc1234', hash: 'abc1234def', author: 'dev', date: '2026-11-02', refs: 'HEAD -> work', subject: '插件 git-repos 0.2.0' },
   ],
 }
 
@@ -160,14 +160,14 @@ const LOG = {
 const GRAPH = {
   ok: true,
   rows: [
-    { hash: 'abc1234def', short: 'abc1234', lane: 0, width: 2, verticals: [], merges: [], parents: [0], refs: ['HEAD', 'work'], author: 'xie', date: '2026-11-20', subject: '插件 git-repos 0.4.0 提交图', body: 'graph body' },
-    { hash: 'def5678abc', short: 'def5678', lane: 1, width: 2, verticals: [], merges: [0], parents: [1], refs: [], author: 'xie', date: '2026-11-19', subject: '合并 feature 分支', body: '' },
+    { hash: 'abc1234def', short: 'abc1234', lane: 0, width: 2, verticals: [], merges: [], parents: [0], refs: ['HEAD', 'work'], author: 'dev', date: '2026-11-20', subject: '插件 git-repos 0.4.0 提交图', body: 'graph body' },
+    { hash: 'def5678abc', short: 'def5678', lane: 1, width: 2, verticals: [], merges: [0], parents: [1], refs: [], author: 'dev', date: '2026-11-19', subject: '合并 feature 分支', body: '' },
   ],
 }
 
 const SYNC = {
   ok: true, upstream: 'origin/work', ahead: 1, behind: 2, fetched: true, fetchError: '', at: '2026-11-20T08:00:00Z',
-  outgoing: [{ short: 'aaa1111', subject: '还没推的提交', author: 'xie', date: '2026-11-20' }],
+  outgoing: [{ short: 'aaa1111', subject: '还没推的提交', author: 'dev', date: '2026-11-20' }],
   incoming: [{ short: 'bbb2222', subject: '远端的新提交', author: 'team', date: '2026-11-20' }],
   files: [{ path: 'README.md', status: 'M' }],
 }
