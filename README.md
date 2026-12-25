@@ -1,12 +1,12 @@
 # DSH Open Plugins
 
-一组自用的 DeepSeek Harness（DSH）插件源码（共 37 个）。放在 GitHub 上**只为给 DSH 开源生态提供一些已经验证过的想法**，
+一组自用的 DeepSeek Harness（DSH）插件源码（共 35 个）。放在 GitHub 上**只为给 DSH 开源生态提供一些已经验证过的想法**，
 不承诺维护、不发布 npm 包、不保证跟着新版 DSH 持续更新。
 推荐用法是**拉取源码后自己维护**。
 
 ## 说明
 
-- 其中 `youdao` / `yuque` 是已作废的旧插件（被飞书方案替代），代码保留供参考；`charter` / `progress` / `guard-check` / `crash-guard` / `model-ladder` 等有测试但未全部真机验证，按需取用。
+- `charter` / `progress` / `guard-check` / `crash-guard` / `model-ladder` 等有测试但未全部真机验证，按需取用。
 
 - 每个子目录是一个**独立插件包**：有自己的 `package.json`、`cordis.patch.yml`、`index.js`、`client.js`（如有）与测试。
   里面不会互相 import，也不需要其他自有插件才能工作。
@@ -53,8 +53,6 @@
 | `split-entry-top` | `dsh-plugin-split-entry-top` | 把 dsh-split-workspace 的分屏入口从左下角挪到会话头部右上角 |
 | `ui-guard` | `dsh-plugin-ui-guard` | 工具派发前机械拒绝抢焦点/真实鼠标键盘/破解凭据等危险本机操作 |
 | `web-search-deepseek-account` | `dsh-plugin-web-search-deepseek-account` | 把 web_search 换成 DeepSeek 账号的 deepseek-flash 原生联网搜索 |
-| `youdao` | `dsh-plugin-youdao` | 有道云笔记：本地只读模式 + 浏览器会话/Cookie 模式，列目录/读正文/新建与追加 |
-| `yuque` | `dsh-plugin-yuque` | 语雀：令牌认证，读知识库/文档、新建更新删除、搜索 |
 
 ## 怎么装
 
